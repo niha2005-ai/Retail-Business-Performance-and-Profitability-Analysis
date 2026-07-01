@@ -1,11 +1,6 @@
 # Retail Business Analytics — Internship Project Report
 
-**Submitted by:** [Your Name]  
-**Roll No.:** [Your Roll Number]  
-**Institution:** [Your College Name], B.Tech Computer Science Engineering (Final Year)  
-**Internship Organization:** [Company Name]  
-**Mentor:** [Mentor Name], [Designation]  
-**Submission Date:** [Date]  
+**Submitted by:** Guggulla Niharika
 
 ---
 
